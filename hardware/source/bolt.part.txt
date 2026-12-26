@@ -1,0 +1,15 @@
+partdown 3
+part "M6 bolt and washer" {
+  bought
+  designation "ISO 4017 M6 x 40, A2-70, with an 18 mm washer and a lock nut"
+  material "304 stainless"
+  color "#b9bdc3"
+  param long = 40 mm in 25..60 mm "Length"
+  sketch washer_plan on xy { ring = circle(d: 18 mm) }
+  washer = extrude(washer_plan, 1.6 mm)
+  sketch head_plan on washer.top { head = ngon(6, across: 10 mm) }
+  head = extrude(head_plan, 4 mm)
+  sketch shank_plan on washer.bottom { shank = circle(d: 6 mm) }
+  shank = extrude(shank_plan, long - 1.6 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+}

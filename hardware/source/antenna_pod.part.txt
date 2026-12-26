@@ -1,0 +1,26 @@
+partdown 3
+part "Satellite antenna pod" {
+  use base = part("base.part")
+  material "ASA" (density: 1070 kg/m3)
+  color "#ece9e1"
+  made by print(walls: 4, infill: 40)
+  or made by print(walls: 4, infill: 40), material "PETG"
+  // why: the solar panel is metal to a radio. This lifts the antenna level with the panel, so that it sees the whole sky
+  param x = 34.5 mm in 33..58 mm "Length"
+  param height = 11.6 mm in 11..16 mm "Height"
+  param antenna = 25 mm in 18..30 mm "Side of the satellite antenna"
+  let roof = 2 mm
+
+  // Stands on the hood's roof, in front of the sunshade
+  sketch plan on xy { outline = rect(x, base.width - 2.4 mm, corner: 6.8 mm) }
+  body = extrude(plan, height)
+  top_edge = chamfer(edges(body.top, body.sides), 1.2 mm)
+  // Bay for the antenna, with a side room for its cable
+  sketch bay_plan on body.bottom { bay = rect(antenna + 1 mm, antenna + 1 mm, corner: 1 mm) + rect(7 mm, 10 mm, center: [0, 14 mm], corner: 1 mm) }
+  bay = cut(bay_plan, depth: height - roof)
+  // Pilots for four M2.5 x 8 screws that come up through the hood's roof
+  pilots = hole(body.bottom, at: grid(center: [0, 0], count: [2, 2], step: [22 mm, 34 mm]), d: 2.1 mm, depth: 7.5 mm)
+  frame seat = place(body.bottom, at: [0, 0])
+  frame antenna_seat = place(origin: [0, 0, height - roof - 0.2 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame print_bed = place(body.top, at: [0, 0])
+}

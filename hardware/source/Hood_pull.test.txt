@@ -1,0 +1,70 @@
+{
+ "title": "Hood pulled up",
+ "format": "5.159",
+ "target": 2,
+ "body": "hood",
+ "inputs": [],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dufpnu32166136261;axis=z;parts=2adiv,1,1 4q21q,1,1 7xkuy,2,0 acm94,1,0 cpspi,1,1 ddtuj,1,1 f15ex,1,0 i603r,1,1 kp6z4,4,0 m2odk,1,1 n3jws,1,1 ojxsz,1,1 rvfg0,1,1 skaq5,4,0 stak5,1,1 uojy0,5,5 utlxr,1,1 xv9kv,3,3;2adiv:contact=-73,37,-72.8,-38.3 -24.5,24.5,-21.8,21.8 3,41.4,41.4,41.4;4q21q:contact=-73,37,-17.9,34 -24.5,24.5,-20,20 3,41.4,19.9,23.9;cpspi:contact=-73,37,-68,-43 -24.5,24.5,-12.5,12.5 3,41.4,41.4,41.4;ddtuj:contact=-73,37,18.1,25.7 -24.5,24.5,-10.5,10.5 3,41.4,9.8,13.8;i603r:contact=-73,37,9.6,31.1 -24.5,24.5,0.7,18.5 3,41.4,21.4,28.4;m2odk:contact=-73,37,-69.8,-69 -24.5,24.5,-16.2,16.3 3,41.4,9.8,39.3;n3jws:contact=-73,37,9.4,30.9 -24.5,24.5,-17.9,-0.1 3,41.4,21.4,33.6;ojxsz:contact=-73,37,-73,37 -24.5,24.5,-23,23 3,41.4,3,9.3;rvfg0:contact=-73,37,-34.3,34.3 -24.5,24.5,-20.3,20.3 3,41.4,9.3,17.4;stak5:contact=-73,37,-17.5,17.5 -24.5,24.5,-15,15 3,41.4,9.8,14.8;uojy0:contact=-73,37,-31,-31,-4,23,23,-23,-23,4,31,31 -24.5,24.5,-18.5,-18.5,-4,10.5,10.5,-10.5,-10.5,4,18.5,18.5 3,41.4,41.4,41.4,41.4,41.4,41.4,41.4,41.4,41.4,41.4,41.4;utlxr:contact=-73,37,-22,-1 -24.5,24.5,-18.4,-0.4 3,41.4,19.9,23.4;xv9kv:contact=-73,37,-17.3,-10.3,-1.8,-11.3,-2.8,8 -24.5,24.5,12,12,12.3,16.9,17.8,17.8 3,41.4,21.4,21.4,21.4,27.4,28.4,28.4;ojxsz:material=ASA;#=15ldljg",
+  "touches": "0=0.87;0:ojxsz=0.87;1=0.85;1:ojxsz=0.85;2=0.86;2:ojxsz=0.86;3=0.85;3:ojxsz=0.85;4=0.86;4:ojxsz=0.86;5=0.85;5:ojxsz=0.85;6=0",
+  "strength": "formed=",
+  "answer": "source=dic61m02166136261;axis=z;solid=2642371465;strength=821325505;up=[0,0,1];asked=622239759;seconds=18"
+ },
+ "partBox": [
+  [-73,-24.5,3],
+  [37,24.5,41.4]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Screw 1",
+   "faces": [
+    "front_holes hole [0,1,0] from [-61.4,-24.5,5.35] to [-58.6,-21,8.15] 0t7z-kx01-314-falg-el9b-@9l8g"
+   ]
+  },
+  {
+   "name": "Screw 2",
+   "faces": [
+    "back_holes hole [0,1,0] from [-61.4,21,5.35] to [-58.6,24.5,8.15] 0t7z-kx01-314-falg-el9b-@sspm"
+   ]
+  },
+  {
+   "name": "Screw 3",
+   "faces": [
+    "front_holes hole [0,1,0] from [-27.4,-24.5,5.35] to [-24.6,-21,8.15] 0t7z-rmna-314-wr0q-el9b-@6bmf"
+   ]
+  },
+  {
+   "name": "Screw 4",
+   "faces": [
+    "back_holes hole [0,1,0] from [-27.4,21,5.35] to [-24.6,24.5,8.15] 0t7z-rmna-314-wr0q-el9b-@gycc"
+   ]
+  },
+  {
+   "name": "Screw 5",
+   "faces": [
+    "front_holes hole [0,1,0] from [24.6,-24.5,5.35] to [27.4,-21,8.15] 0t7z-e7qj-314-falg-wr0q-@sb1a"
+   ]
+  },
+  {
+   "name": "Screw 6",
+   "faces": [
+    "back_holes hole [0,1,0] from [24.6,21,5.35] to [27.4,24.5,8.15] 0t7z-e7qj-314-falg-wr0q-@7a5t"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pull on the roof",
+   "faces": [
+    "room flat [0,0,-1] from [-69,-19,39.4] to [33,19,39.4] 0t7z-lpm3-98-@6gka"
+   ],
+   "force": [0,0,"100 N"],
+   "supports": false
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "model": "model.json", "out": "out",
+ "looks": {"tray": "teal", "base": "blue", "panel": "solar_panel", "battery": "lipo", "radio": "xiao_radio", "lora": "pcb_black", "board": "pcb", "gps_board": "chip", "gps_antenna": "cream", "lora_antenna": "orange", "*_plug": "cream", "heat_switch": "cream", "pads": "rubber", "sleeves": "metal", "bolts": "steel"},
+ "cutaway": {
+  "cut": ["base", "hood", "tray", "shade", "spacers", "wire_sleeve", "panel", "pod", "pads"],
+  "plane": {"axis": "y", "at": 0, "remove": "-"},
+  "view": [0.4, -1, 0.3],
+  "scene": [{"name": "deck", "box": [196, 74, 5], "at": [-18, 0, -22], "look": "red", "holes": [{"at": [-84, 13, -22], "radius": 3.3}, {"at": [48, 13, -22], "radius": 3.3}, {"at": [-84, -13, -22], "radius": 3.3}, {"at": [48, -13, -22], "radius": 3.3}]}],
+  "labels": {
+   "panel": ["Solar panel", "charges the battery", "r"],
+   "hood": ["Printed hood", "sheds rain", "r"],
+   "pod": ["Antenna pod", "keeps the sky in view", "l"],
+   "gps_antenna": ["Satellite antenna", "finds the position", "l"],
+   "lora_antenna": ["LoRa antenna", "away from the panel", "l"],
+   "gps_board": ["Satellite receiver", "rests most of the time", "l"],
+   "radio": ["XIAO + LoRa radio", "feels shaking, sends news", "r"],
+   "battery": ["LiPo battery", "under the tray", "r"],
+   "bolts": ["Four M6 bolts", "with lock nuts", "r"],
+   "pads": ["Rubber pad", "off the hot steel", "l"],
+   "deck": ["Trailer or machine", "flat steel", "r"]
+  }
+ },
+ "exploded": {
+  "view": [0.6, -1, 0.5],
+  "rows": [["pod", "panel"], ["gps_antenna", "shade"], ["spacers", "wire_sleeve"], "hood", ["radio", "lora"], ["battery_plug", "solar_plug", "heat_plug"], ["board", "gps_board", "lora_antenna"], "tray", ["battery", "heat_switch"], "bolts", "sleeves", "base", "pads"],
+  "labels": {
+   "panel": ["Solar panel", "5 V, 60 mA, 68 × 37 mm"],
+   "shade": ["Sunshade", "printed"],
+   "pod": ["Antenna pod", "printed"],
+   "gps_antenna": ["Satellite antenna", "comes with the L76K"],
+   "spacers": ["Spacers, wire sleeve", "printed, air gap for cooling"],
+   "hood": ["Hood", "printed"],
+   "radio": ["XIAO nRF52840 Sense", "runs the program", "r"],
+   "lora": ["LoRa radio", "Wio-SX1262 for XIAO", "l"],
+   "board": ["Circuit board", "hardware/pcb", "r"],
+   "gps_board": ["Satellite receiver", "Seeed L76K module", "l"],
+   "lora_antenna": ["LoRa antenna", "865 to 868 MHz, stick-on"],
+   "tray": ["Tray", "printed"],
+   "battery": ["LiPo battery", "500 mAh, protected"],
+   "heat_switch": ["Heat switch", "KSD9700, 40 °C, N/C"],
+   "base": ["Base", "printed"],
+   "bolts": ["Bolts", "4 × M6 × 40, stainless"],
+   "sleeves": ["Steel sleeves", "10 mm outside, 20 mm long"],
+   "pads": ["Rubber pads", "printed in TPU"]
+  }
+ }
+}

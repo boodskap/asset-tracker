@@ -1,0 +1,57 @@
+{
+ "title": "Pod pulled",
+ "format": "5.159",
+ "target": 2,
+ "body": "pod",
+ "inputs": [],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dic61m02166136261;axis=z;parts=4q21q,1,0 5gjkq,1,1 7xkuy,2,0 acm94,1,0 cpspi,1,1 ddtuj,1,0 f15ex,1,0 i603r,1,0 kp6z4,4,0 m2odk,1,0 n3jws,1,0 ojxsz,1,0 rvfg0,1,0 skaq5,4,0 stak5,1,0 uojy0,5,0 utlxr,1,0 xv9kv,3,0;5gjkq:contact=-17.3,17.3,-17.3,17.3 -21.8,21.8,-21.8,21.8 0,11.6,0,0;cpspi:contact=-17.3,17.3,-12.5,12.5 -21.8,21.8,-12.5,12.5 0,11.6,0.9,9.4;5gjkq:material=ASA;#=12o1vav",
+  "strength": "formed=",
+  "answer": "source=dic61m02166136261;axis=z;solid=3260124816;strength=2671842540;up=[0,0,1];asked=3125116809;seconds=14"
+ },
+ "partBox": [
+  [-17.25,-21.8,0],
+  [17.25,21.8,11.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Screw 1",
+   "faces": [
+    "pilots hole [0,0,1] from [-12.05,-18.05,0] to [-9.95,-15.95,7.5] 0t7z-lbb2-313-ujnl-7dh7-@s1xo"
+   ]
+  },
+  {
+   "name": "Screw 2",
+   "faces": [
+    "pilots hole [0,0,1] from [-12.05,15.95,0] to [-9.95,18.05,7.5] 0t7z-bkrc-313-vqeg-jd30-@6dmy"
+   ]
+  },
+  {
+   "name": "Screw 3",
+   "faces": [
+    "pilots hole [0,0,1] from [9.95,-18.05,0] to [12.05,-15.95,7.5] 0t7z-em1k-313-jd30-vqeg-@awb7"
+   ]
+  },
+  {
+   "name": "Screw 4",
+   "faces": [
+    "pilots hole [0,0,1] from [9.95,15.95,0] to [12.05,18.05,7.5] 0t7z-seke-313-7dh7-ujnl-@99ep"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pull on the pod",
+   "faces": [
+    "body flat [1,0,0] from [17.25,-15,0] to [17.25,15,10.4] 0t7z-lpm3-100-@g20r"
+   ],
+   "force": ["100 N",0,0],
+   "supports": false
+  }
+ ]
+}

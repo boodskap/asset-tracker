@@ -1,0 +1,50 @@
+partdown 3
+part "Base with mounting ears" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#ece9e1"
+  made by print(walls: 6, infill: 100)
+  or made by print(walls: 6, infill: 100), material "PETG", warning "Weaker than ASA on a hot day, and not tested"
+
+  // The shared solar case is 74 mm long. It is longer here on one side only, for the satellite antenna
+  param extra = 36 mm in 34..60 mm "Extra length for the satellite antenna"
+  param width = 46 mm in 46..80 mm "Body width"
+  param ear = 22 mm in 22..30 mm "Length of each ear"
+  param ear_t = 11 mm in 9..14 mm "Thickness of the ears"
+  param sleeve_d = 10.4 mm in 8..14 mm "Hole for the steel sleeve"
+  let core_x = 74 mm
+  let x1 = core_x / 2
+  let x0 = -core_x / 2 - extra
+  let length = x1 - x0
+  let mid_x = (x0 + x1) / 2
+  let low = -10 mm
+  let plug_top = 9.25 mm
+  let bolts = [[x0 - ear / 2, 13 mm], [x0 - ear / 2, -13 mm], [x1 + ear / 2, 13 mm], [x1 + ear / 2, -13 mm]]
+
+  // Thick floor with an ear at each end. The bolts stay outside the case, so no hole can leak
+  sketch ears_plan on xy(low) { outline = rect(length + 2 * ear, width, center: [mid_x, 0], corner: 8 mm) }
+  ears = extrude(ears_plan, ear_t)
+  sketch foot_plan on xy(low) { outline = rect(length, width, center: [mid_x, 0], corner: 8 mm) }
+  foot = extrude(foot_plan, 2 mm - low)
+  // Sloped shoulder: sheds rain, and prints without supports
+  sketch slope_low on xy(2 mm) { outline = rect(length, width, center: [mid_x, 0], corner: 8 mm) }
+  sketch slope_high on xy(4.25 mm) { outline = rect(length - 4.5 mm, width - 4.5 mm, center: [mid_x, 0], corner: 5.75 mm) }
+  shoulder = loft([slope_low, slope_high])
+  // Plug that the hood slides over
+  sketch plug_plan on xy(4.25 mm) { outline = rect(length - 4.5 mm, width - 4.5 mm, center: [mid_x, 0], corner: 5.75 mm) }
+  plug = extrude(plug_plan, plug_top - 4.25 mm)
+
+  // Holes for steel sleeves: the bolts press on steel, so the plastic can't creep and let them loosen
+  sleeve_holes = hole(ears.top, at: bolts, d: sleeve_d)
+
+  // Pilot holes for the M2.5 screws through the hood
+  front_pilots = hole(plug.front, at: [[-60 mm, 6.75 mm], [-26 mm, 6.75 mm], [26 mm, 6.75 mm]], d: 2.1 mm, depth: 8 mm)
+  back_pilots = hole(plug.back, at: [[60 mm, 6.75 mm], [-26 mm, 6.75 mm], [26 mm, 6.75 mm]], d: 2.1 mm, depth: 8 mm)
+  // Pilot holes for the M2.5 screws through the tray
+  tray_pilots = hole(plug.top, at: [[-31 mm, 15.5 mm], [31 mm, 15.5 mm], [31 mm, -15.5 mm]], d: 2.1 mm, depth: 7 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame ear_a = place(origin: [x0 - ear / 2, 0, low], z: [0, 0, -1], x: [1, 0, 0])
+  frame ear_b = place(origin: [x1 + ear / 2, 0, low], z: [0, 0, -1], x: [1, 0, 0])
+  frame bolt_seats = place(ears.top, at: bolts)
+  frame print_bed = place(ears.bottom, at: [0, 0])
+}

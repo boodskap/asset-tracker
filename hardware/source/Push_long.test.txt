@@ -1,0 +1,87 @@
+{
+ "title": "Pushed lengthwise",
+ "format": "5.159",
+ "target": 2,
+ "body": "base",
+ "inputs": [
+  "hood.top"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dic61m02166136261;axis=z;parts=2adiv,1,0 4q21q,1,0 5gjkq,1,1 7xkuy,2,2 acm94,1,0 cpspi,1,0 ddtuj,1,1 f15ex,1,0 i603r,1,0 kp6z4,4,4 m2odk,1,1 n3jws,1,0 rvfg0,1,1 skaq5,4,4 stak5,1,1 uojy0,5,0 utlxr,1,0 xv9kv,3,0;5gjkq:contact=-95,59,-73,37 -23,23,-23,23 -10,9.3,3,9.3;7xkuy:contact=-95,59,-95,37,-73,59 -23,23,-23,-23,23,23 -10,9.3,-10,-10,-10,-10;ddtuj:contact=-95,59,18.1,25.7 -23,23,-10.5,10.5 -10,9.3,9.3,9.3;kp6z4:contact=-95,59,-89,-89,43,43,-79,-79,53,53 -23,23,-18,-18,8,8,-8,-8,18,18 -10,9.3,-10,-10,-10,-10,1,1,1,1;m2odk:contact=-95,59,-69.8,-69 -23,23,-16.2,16.3 -10,9.3,9.3,9.3;rvfg0:contact=-95,59,-34.3,34.3 -23,23,-20.3,20.3 -10,9.3,9.3,9.3;skaq5:contact=-95,59,-93,-93,39,39,-75,-75,57,57 -23,23,-22,-22,4,4,-4,-4,22,22 -10,9.3,-10,-10,-10,-10,6.6,6.6,6.6,6.6;stak5:contact=-95,59,-17.5,17.5 -23,23,-15,15 -10,9.3,9.3,9.3;kp6z4:material=304 stainless;skaq5:material=304 stainless;7xkuy:material=TPU 95A;hood.top @ hood.top:mm1:41.4 @ hood.top=41.4;5gjkq:layout=5390,0,-18,0,22.2,154,46,19.3;#=1tsi8ax",
+  "touches": "0=1;0:kp6z4=1;0:skaq5=1;1=1;1:kp6z4=1;1:skaq5=1;2=1;2:kp6z4=1;2:skaq5=1;3=1;3:kp6z4=1;3:skaq5=1;4=1;4:7xkuy=1;4:skaq5=0.75;5=1;5:7xkuy=1;5:skaq5=0.74;6=1;6:5gjkq=1",
+  "strength": "formed=",
+  "answer": "source=dic61m02166136261;axis=z;solid=1632948782;strength=3414762628;up=[0,0,1];asked=3213708945;seconds=16",
+  "edges": "19wyutf=x -95~-73 -95~59 middle min0:-89.2 max0:-78.8|sleeve_holes hole [0,0,-1] from [-89.2,-18.2,-10] to [-78.8,-7.8,1] 0t7z-lbb2-314-ya3f-3zpt-@z0ry;16pozwb=x 37~59 -95~59 middle min0:42.8 max0:53.2|sleeve_holes hole [0,0,-1] from [42.8,-18.2,-10] to [53.2,-7.8,1] 0t7z-em1k-314-ah96-hxra-@t9sg;1p95kdq=x -18~-18 -61.05~27.05 median max0:-24.95 max:27.05,y 0~0 -20.75~20.75 middle min1:-12.75 min2:12.75,z 41.4~41.4 5.7~7.8 near max:7.8 max:7.8|front_pilots hole [0,1,0] from [-27.05,-20.75,5.7] to [-24.95,-12.75,7.8] 0t7z-rmna-314-wr0q-el9b-@g61t|front_pilots flat [0,-1,0] from [-27.05,-12.75,5.7] to [-24.95,-12.75,7.8] 0t7z-rmna-78-jy8r-hkym-@1tjt|back_pilots flat [0,1,0] from [-27.05,12.75,5.7] to [-24.95,12.75,7.8] 0t7z-rmna-78-qhoo-1vjv-@brnc"
+ },
+ "partBox": [
+  [-95,-23,-10],
+  [59,23,9.25]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Bolt 1",
+   "faces": [
+    "sleeve_holes hole [0,0,-1] from [-89.2,7.8,-10] to [-78.8,18.2,1] 0t7z-bkrc-314-hxra-ah96-@44x1"
+   ]
+  },
+  {
+   "name": "Bolt 2",
+   "faces": [
+    "sleeve_holes hole [0,0,-1] from [-89.2,-18.2,-10] to [-78.8,-7.8,1] 0t7z-lbb2-314-ya3f-3zpt-@z0ry"
+   ]
+  },
+  {
+   "name": "Bolt 3",
+   "faces": [
+    "sleeve_holes hole [0,0,-1] from [42.8,7.8,-10] to [53.2,18.2,1] 0t7z-seke-314-3zpt-ya3f-@2nvr"
+   ]
+  },
+  {
+   "name": "Bolt 4",
+   "faces": [
+    "sleeve_holes hole [0,0,-1] from [42.8,-18.2,-10] to [53.2,-7.8,1] 0t7z-em1k-314-ah96-hxra-@t9sg"
+   ]
+  },
+  {
+   "name": "Pad left",
+   "faces": [
+    "ears flat [0,0,-1] from [-95,-23,-10] to [59,23,-10] 0t7z-lpm3-94-@6mvm"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["-95 mm","-73 mm"]
+   }
+  },
+  {
+   "name": "Pad right",
+   "faces": [
+    "ears flat [0,0,-1] from [-95,-23,-10] to [59,23,-10] 0t7z-lpm3-94-@6mvm"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["37 mm","59 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "On the case",
+   "faces": [
+    "front_pilots hole [0,1,0] from [-61.05,-20.75,5.7] to [-58.95,-12.75,7.8] 0t7z-kx01-314-falg-el9b-@nn0q",
+    "front_pilots hole [0,1,0] from [24.95,-20.75,5.7] to [27.05,-12.75,7.8] 0t7z-e7qj-314-falg-wr0q-@i8b0",
+    "front_pilots hole [0,1,0] from [-27.05,-20.75,5.7] to [-24.95,-12.75,7.8] 0t7z-rmna-314-wr0q-el9b-@g61t",
+    "back_pilots hole [0,1,0] from [-61.05,12.75,5.7] to [-58.95,20.75,7.8] 0t7z-kx01-314-falg-el9b-@sz08",
+    "back_pilots hole [0,1,0] from [24.95,12.75,5.7] to [27.05,20.75,7.8] 0t7z-e7qj-314-falg-wr0q-@ns33",
+    "back_pilots hole [0,1,0] from [-27.05,12.75,5.7] to [-24.95,20.75,7.8] 0t7z-rmna-314-wr0q-el9b-@jcpi"
+   ],
+   "through": ["-18 mm",0,"41.4 mm"],
+   "force": ["200 N",0,0],
+   "supports": false
+  }
+ ]
+}

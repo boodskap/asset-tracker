@@ -1,0 +1,16 @@
+partdown 3
+part "Circuit board" {
+  bought
+  designation "Our own board from hardware/pcb, 2 layers, 1.6 mm, with its plug sockets"
+  mass 14 g
+  color "#0f5a3a"
+  // The board's real shape is in hardware/pcb. x and y are the case's own
+  sketch plan on xy {
+    outline = polygon([[7.9 mm, -20 mm], [34 mm, -20 mm], [34 mm, 20 mm], [-17.9 mm, 20 mm], [-17.9 mm, 1.6 mm], [7.9 mm, 1.6 mm]], corner: [1 mm, 4.5 mm, 4.5 mm, 1 mm, 1 mm, 0.2 mm])
+  }
+  plate = extrude(plan, 1.6 mm)
+  // the row of pins for the five wires of the satellite receiver
+  sketch row_plan on plate.top { row = rect(12.7 mm, 2.5 mm, center: [-8.32 mm, 3.4 mm]) }
+  row = extrude(row_plan, 2.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

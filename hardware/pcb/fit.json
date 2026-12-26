@@ -1,0 +1,95 @@
+{
+ "case": "../asset_tracker.step",
+ "z": 19.85,
+ "ignore": [
+  "Our own board from hardware/pcb",
+  "Circuit board",
+  "XIAO nRF52840",
+  "Seeed XIAO",
+  "LoRa radio board",
+  "Wio-SX1262",
+  "Plug socket",
+  "JST",
+  "Satellite receiver"
+ ],
+ "add": [
+  {
+   "name": "Tray screw head",
+   "box": [
+    5,
+    5,
+    2.1
+   ],
+   "at": [
+    31,
+    15.5,
+    17.35
+   ]
+  },
+  {
+   "name": "Tray screw head",
+   "box": [
+    5,
+    5,
+    2.1
+   ],
+   "at": [
+    31,
+    -15.5,
+    17.35
+   ]
+  },
+  {
+   "name": "Tray screw head",
+   "box": [
+    5,
+    5,
+    2.1
+   ],
+   "at": [
+    -31,
+    15.5,
+    17.35
+   ]
+  },
+  {
+   "name": "Sunshade nut and screw",
+   "box": [
+    5,
+    5,
+    2.5
+   ],
+   "at": [
+    27,
+    14.5,
+    36.9
+   ]
+  },
+  {
+   "name": "Sunshade nut and screw",
+   "box": [
+    5,
+    5,
+    2.5
+   ],
+   "at": [
+    27,
+    -14.5,
+    36.9
+   ]
+  },
+  {
+   "name": "Satellite receiver with wires",
+   "box": [
+    25,
+    20,
+    8
+   ],
+   "at": [
+    -11.5,
+    -9.4,
+    19.85
+   ]
+  }
+ ]
+}

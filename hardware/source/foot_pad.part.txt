@@ -1,0 +1,14 @@
+partdown 3
+part "Rubber pad" {
+  use base = part("base.part")
+  material "TPU 95A" (density: 1210 kg/m3, modulus: 26 MPa, yield: 9 MPa)
+  color "#3a3d42"
+  made by print(walls: 4, infill: 100)
+  // Lifts the case off hot steel so that air passes below, and softens shaking. The steel sleeves limit how far it is pressed
+  param thick = 9.5 mm in 4..14 mm "Thickness before it is pressed"
+  sketch plan on xy { outline = rect(base.ear, base.width, corner: 6 mm) }
+  pad = extrude(plan, thick)
+  holes = hole(pad.top, at: [[0, 13 mm], [0, -13 mm]], d: base.sleeve_d)
+  frame top = place(pad.top, at: [0, 0])
+  frame print_bed = place(pad.bottom, at: [6 mm, 0])
+}
