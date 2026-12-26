@@ -49,6 +49,10 @@ flowchart LR
 
 The satellite antenna has its own small housing beside the solar panel, because a panel above it would block the sky. The LoRa antenna stands aslant at the same end, away from the panel and the battery. The bolts go through steel sleeves, so the plastic cannot creep and let them come loose. Two rubber pads lift the case off hot steel.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 The pictures are drawn from the 3D model. They show the [circuit board](#circuit-board); a hand-wired unit has the two radio boards stacked instead. Nuts, small screws and wires are left out, and small details on the bought parts are simplified.
 
 ## How far it reaches
@@ -151,9 +155,7 @@ Solder the five wires straight to the L76K, without pin rows. **Follow the names
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [further up, beside the other pictures of the product](#how-it-fits-together).
 
 The board replaces the wiring above, except the five wires to the satellite receiver, which lies beside it. The radio boards are the same bought ones, and the program does not change. The pictures of the radio boards are simplified.
 
