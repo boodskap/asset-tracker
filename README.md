@@ -2,8 +2,10 @@
 
 A small solar box that you bolt to a trailer, a tool store or a generator, and that you can print and build yourself. It tells you **where the thing stands, and when somebody starts to move it.** It finds its position by satellite and sends it by LoRa to a [receiver](https://github.com/boodskap/lora-receiver) or to a LoRaWAN gateway. The receiver can pass it on to [Boodskap](https://boodskap.io), an IoT platform. There is no SIM card and no monthly fee.
 
-> [!IMPORTANT]
-> This is a proof of concept. The program compiles for the board and its decisions are tested on a computer, but nothing has been printed, wired or run on a real board yet. Have someone qualified check the design, the wiring and the fitting before you use it. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+>
+> Have someone qualified check the fitting before you use it.
 
 **Who it is for:** builders and equipment hire, farms, events, facility teams, workshops, utilities and depots that lend out trailers, lockable tool stores, lighting towers, pumps, compressors and generators.
 
